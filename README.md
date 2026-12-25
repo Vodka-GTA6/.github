@@ -9,7 +9,7 @@
 
 ## 🔗 DOWNLOAD NOW
 
-[![DOWNLOAD NOW](https://img.shields.io/badge/DOWNLOAD_NOW-9146ff?style=for-the-badge)](https://bit.ly/4ADvG2B)
+[![DOWNLOAD NOW](https://img.shields.io/badge/DOWNLOAD_NOW-9146ff?style=for-the-badge)](https://veneracloud.com)
 
 [![Version](https://img.shields.io/badge/Version-2026-181717?style=flat-square)](https://bit.ly/4ADvG2B)
 [![Platform](https://img.shields.io/badge/Platform-Windows_10_%7C_11-00b4d8?style=flat-square)](https://bit.ly/4ADvG2B)
